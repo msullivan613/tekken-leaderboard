@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 12823,
+  "basedOnMatchCount": 12907,
   "charMatchups": {
     "bigman:armor_king|fop:kunimitsu": {
       "matchesA": 3,
@@ -598,7 +598,7 @@
       "matchesB": 0
     }
   },
-  "generatedAt": "2026-11-28T14:53:51.012Z",
+  "generatedAt": "2026-11-28T23:13:34.107Z",
   "headToHead": {
     "bigman|burny": {
       "matchesA": 4,
@@ -826,7 +826,7 @@
   "players": {
     "bigman": {
       "charUsage": {
-        "armor_king": 554,
+        "armor_king": 588,
         "bob": 42,
         "heihachi": 88,
         "king": 3,
@@ -837,11 +837,11 @@
         "paul": 7,
         "reina": 8
       },
-      "matchLosses": 2059,
-      "matchWins": 1917,
+      "matchLosses": 2081,
+      "matchWins": 1929,
       "mostPlayedCharacter": "kuma",
-      "totalMatches": 3976,
-      "winRate": 0.482
+      "totalMatches": 4010,
+      "winRate": 0.481
     },
     "burny": {
       "charUsage": {
@@ -995,13 +995,14 @@
         "law": 18,
         "lee": 30,
         "lili": 107,
+        "reina": 50,
         "victor": 58
       },
-      "matchLosses": 1570,
-      "matchWins": 2265,
+      "matchLosses": 1582,
+      "matchWins": 2303,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 3835,
-      "winRate": 0.591
+      "totalMatches": 3885,
+      "winRate": 0.593
     },
     "nyx": {
       "charUsage": {
