@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 25807,
+  "basedOnMatchCount": 25890,
   "charMatchups": {
     "afriking:armor_king|bigkuma:kuma": {
       "matchesA": 2,
@@ -10,7 +10,7 @@
       "matchesB": 20
     }
   },
-  "generatedAt": "2026-11-30T05:35:49.317Z",
+  "generatedAt": "2026-11-30T17:59:46.292Z",
   "headToHead": {
     "afriking|bigkuma": {
       "matchesA": 2,
@@ -23,19 +23,25 @@
       "matchesB": 20,
       "roundsA": 32,
       "roundsB": 69
+    },
+    "kragsloor|phine": {
+      "matchesA": 0,
+      "matchesB": 1,
+      "roundsA": 1,
+      "roundsB": 3
     }
   },
   "players": {
     "afriking": {
       "charUsage": {
-        "armor_king": 1162,
+        "armor_king": 1205,
         "lars": 77
       },
-      "matchLosses": 562,
-      "matchWins": 677,
+      "matchLosses": 583,
+      "matchWins": 699,
       "mostPlayedCharacter": "armor_king",
-      "totalMatches": 1239,
-      "winRate": 0.546
+      "totalMatches": 1282,
+      "winRate": 0.545
     },
     "bard": {
       "charUsage": {
@@ -136,19 +142,19 @@
       "charUsage": {
         "anna": 2,
         "bob": 453,
-        "bryan": 108,
+        "bryan": 109,
         "dragunov": 138,
-        "fahkumram": 153,
+        "fahkumram": 155,
         "kazuya": 3,
         "law": 3,
         "lidia": 21,
         "miary_zo": 2,
         "steve": 29
       },
-      "matchLosses": 314,
-      "matchWins": 646,
+      "matchLosses": 315,
+      "matchWins": 649,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 960,
+      "totalMatches": 964,
       "winRate": 0.673
     },
     "literally_kirby": {
@@ -215,17 +221,17 @@
     "phine": {
       "charUsage": {
         "asuka": 1,
-        "azucena": 7259,
+        "azucena": 7273,
         "bob": 5,
         "jun": 476,
         "kunimitsu": 462,
         "paul": 32
       },
-      "matchLosses": 2880,
-      "matchWins": 5355,
+      "matchLosses": 2883,
+      "matchWins": 5366,
       "mostPlayedCharacter": "azucena",
-      "totalMatches": 8235,
-      "winRate": 0.65
+      "totalMatches": 8249,
+      "winRate": 0.651
     },
     "puma": {
       "charUsage": {
@@ -243,8 +249,8 @@
         "bob": 686,
         "bryan": 80,
         "dragunov": 193,
-        "eddy": 688,
-        "fahkumram": 917,
+        "eddy": 707,
+        "fahkumram": 921,
         "feng": 192,
         "king": 53,
         "kunimitsu": 812,
@@ -253,11 +259,11 @@
         "paul": 61,
         "raven": 29
       },
-      "matchLosses": 2234,
-      "matchWins": 2430,
+      "matchLosses": 2238,
+      "matchWins": 2449,
       "mostPlayedCharacter": "fahkumram",
-      "totalMatches": 4664,
-      "winRate": 0.521
+      "totalMatches": 4687,
+      "winRate": 0.523
     },
     "skrt": {
       "charUsage": {
