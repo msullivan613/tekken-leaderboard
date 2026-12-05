@@ -1,13 +1,13 @@
 {
-  "basedOnMatchCount": 13173,
+  "basedOnMatchCount": 13216,
   "charMatchups": {
     "bigman:armor_king|fop:kunimitsu": {
       "matchesA": 3,
       "matchesB": 0
     },
     "bigman:armor_king|fop:reina": {
-      "matchesA": 11,
-      "matchesB": 23
+      "matchesA": 15,
+      "matchesB": 31
     },
     "bigman:armor_king|gnarlyidk:panda": {
       "matchesA": 2,
@@ -98,8 +98,8 @@
       "matchesB": 0
     },
     "bigman:kuma|fop:reina": {
-      "matchesA": 29,
-      "matchesB": 43
+      "matchesA": 37,
+      "matchesB": 49
     },
     "bigman:kuma|gnarlyidk:alisa": {
       "matchesA": 0,
@@ -191,7 +191,7 @@
     },
     "bigman:panda|fop:reina": {
       "matchesA": 22,
-      "matchesB": 26
+      "matchesB": 29
     },
     "bigman:panda|gnarlyidk:panda": {
       "matchesA": 1,
@@ -598,7 +598,7 @@
       "matchesB": 0
     }
   },
-  "generatedAt": "2026-12-04T20:12:46.553Z",
+  "generatedAt": "2026-12-05T05:34:55.744Z",
   "headToHead": {
     "bigman|burny": {
       "matchesA": 4,
@@ -619,10 +619,10 @@
       "roundsB": 2
     },
     "bigman|fop": {
-      "matchesA": 75,
-      "matchesB": 107,
-      "roundsA": 314,
-      "roundsB": 410
+      "matchesA": 87,
+      "matchesB": 124,
+      "roundsA": 374,
+      "roundsB": 474
     },
     "bigman|gnarlyidk": {
       "matchesA": 16,
@@ -826,22 +826,22 @@
   "players": {
     "bigman": {
       "charUsage": {
-        "armor_king": 745,
+        "armor_king": 757,
         "bob": 42,
         "heihachi": 88,
         "king": 3,
-        "kuma": 2286,
+        "kuma": 2300,
         "kunimitsu": 13,
         "nina": 10,
-        "panda": 989,
+        "panda": 992,
         "paul": 7,
         "reina": 8
       },
-      "matchLosses": 2181,
-      "matchWins": 2010,
+      "matchLosses": 2198,
+      "matchWins": 2022,
       "mostPlayedCharacter": "kuma",
-      "totalMatches": 4191,
-      "winRate": 0.48
+      "totalMatches": 4220,
+      "winRate": 0.479
     },
     "burny": {
       "charUsage": {
@@ -909,10 +909,10 @@
         "azucena": 3,
         "bryan": 1,
         "claudio": 1,
-        "devil_jin": 26,
+        "devil_jin": 29,
         "dragunov": 12,
         "fahkumram": 1,
-        "feng": 18,
+        "feng": 22,
         "heihachi": 3,
         "jack8": 3,
         "jun": 1,
@@ -922,18 +922,18 @@
         "leroy": 16,
         "lili": 8,
         "paul": 40,
-        "reina": 1740,
+        "reina": 1776,
         "shaheen": 5,
         "steve": 1,
         "xiaoyu": 1,
         "yoshimitsu": 1,
         "zafina": 1
       },
-      "matchLosses": 683,
-      "matchWins": 1277,
+      "matchLosses": 696,
+      "matchWins": 1307,
       "mostPlayedCharacter": "reina",
-      "totalMatches": 1960,
-      "winRate": 0.652
+      "totalMatches": 2003,
+      "winRate": 0.653
     },
     "gnarlyidk": {
       "charUsage": {
