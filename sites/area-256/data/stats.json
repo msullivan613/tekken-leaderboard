@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 26578,
+  "basedOnMatchCount": 26626,
   "charMatchups": {
     "afriking:armor_king|bigkuma:kuma": {
       "matchesA": 2,
@@ -8,9 +8,13 @@
     "afriking:armor_king|phine:azucena": {
       "matchesA": 6,
       "matchesB": 20
+    },
+    "kingbreadsticks:bryan|omni:armor_king": {
+      "matchesA": 2,
+      "matchesB": 0
     }
   },
-  "generatedAt": "2026-12-06T15:00:01.263Z",
+  "generatedAt": "2026-12-06T23:48:47.827Z",
   "headToHead": {
     "afriking|bigkuma": {
       "matchesA": 2,
@@ -23,6 +27,12 @@
       "matchesB": 20,
       "roundsA": 32,
       "roundsB": 69
+    },
+    "kingbreadsticks|omni": {
+      "matchesA": 2,
+      "matchesB": 0,
+      "roundsA": 6,
+      "roundsB": 0
     },
     "kragsloor|phine": {
       "matchesA": 0,
@@ -108,35 +118,35 @@
     "holycrow": {
       "charUsage": {
         "azucena": 67,
-        "shaheen": 276
+        "shaheen": 287
       },
-      "matchLosses": 137,
-      "matchWins": 206,
+      "matchLosses": 139,
+      "matchWins": 215,
       "mostPlayedCharacter": "shaheen",
-      "totalMatches": 343,
-      "winRate": 0.601
+      "totalMatches": 354,
+      "winRate": 0.607
     },
     "kingbreadsticks": {
       "charUsage": {
         "armor_king": 233,
         "azucena": 89,
         "bob": 356,
-        "bryan": 73,
+        "bryan": 87,
         "dragunov": 291,
         "feng": 118,
         "king": 152,
         "kunimitsu": 22,
         "lars": 110,
         "leroy": 143,
-        "lidia": 40,
+        "lidia": 44,
         "shaheen": 15,
         "victor": 12
       },
-      "matchLosses": 603,
-      "matchWins": 1097,
+      "matchLosses": 605,
+      "matchWins": 1113,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 1700,
-      "winRate": 0.645
+      "totalMatches": 1718,
+      "winRate": 0.648
     },
     "kragsloor": {
       "charUsage": {
@@ -144,18 +154,18 @@
         "bob": 453,
         "bryan": 130,
         "dragunov": 149,
-        "fahkumram": 195,
+        "fahkumram": 214,
         "kazuya": 3,
         "law": 3,
         "lidia": 21,
         "miary_zo": 2,
         "steve": 31
       },
-      "matchLosses": 337,
-      "matchWins": 701,
+      "matchLosses": 342,
+      "matchWins": 715,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 1038,
-      "winRate": 0.675
+      "totalMatches": 1057,
+      "winRate": 0.676
     },
     "literally_kirby": {
       "charUsage": {
@@ -207,16 +217,16 @@
     },
     "omni": {
       "charUsage": {
-        "armor_king": 183,
+        "armor_king": 185,
         "bob": 20,
         "heihachi": 7,
         "lars": 35
       },
-      "matchLosses": 84,
+      "matchLosses": 86,
       "matchWins": 161,
       "mostPlayedCharacter": "armor_king",
-      "totalMatches": 245,
-      "winRate": 0.657
+      "totalMatches": 247,
+      "winRate": 0.652
     },
     "phine": {
       "charUsage": {
