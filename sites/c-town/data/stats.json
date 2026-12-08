@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 13276,
+  "basedOnMatchCount": 13328,
   "charMatchups": {
     "bigman:armor_king|fop:kunimitsu": {
       "matchesA": 3,
@@ -598,7 +598,7 @@
       "matchesB": 0
     }
   },
-  "generatedAt": "2026-12-07T18:05:52.473Z",
+  "generatedAt": "2026-12-08T09:20:31.714Z",
   "headToHead": {
     "bigman|burny": {
       "matchesA": 4,
@@ -661,10 +661,10 @@
       "roundsB": 5
     },
     "bigman|stone": {
-      "matchesA": 0,
-      "matchesB": 2,
-      "roundsA": 2,
-      "roundsB": 6
+      "matchesA": 1,
+      "matchesB": 6,
+      "roundsA": 9,
+      "roundsB": 20
     },
     "bigman|sugarfree": {
       "matchesA": 39,
@@ -826,21 +826,21 @@
   "players": {
     "bigman": {
       "charUsage": {
-        "armor_king": 795,
+        "armor_king": 808,
         "bob": 42,
         "heihachi": 88,
         "king": 3,
-        "kuma": 2300,
+        "kuma": 2311,
         "kunimitsu": 13,
         "nina": 10,
         "panda": 992,
         "paul": 7,
         "reina": 8
       },
-      "matchLosses": 2219,
-      "matchWins": 2039,
+      "matchLosses": 2232,
+      "matchWins": 2050,
       "mostPlayedCharacter": "kuma",
-      "totalMatches": 4258,
+      "totalMatches": 4282,
       "winRate": 0.479
     },
     "burny": {
@@ -922,18 +922,18 @@
         "leroy": 16,
         "lili": 8,
         "paul": 40,
-        "reina": 1798,
+        "reina": 1814,
         "shaheen": 5,
         "steve": 1,
         "xiaoyu": 1,
         "yoshimitsu": 1,
         "zafina": 1
       },
-      "matchLosses": 701,
-      "matchWins": 1324,
+      "matchLosses": 702,
+      "matchWins": 1339,
       "mostPlayedCharacter": "reina",
-      "totalMatches": 2025,
-      "winRate": 0.654
+      "totalMatches": 2041,
+      "winRate": 0.656
     },
     "gnarlyidk": {
       "charUsage": {
@@ -980,7 +980,7 @@
       "charUsage": {
         "armor_king": 361,
         "asuka": 46,
-        "bob": 1920,
+        "bob": 1932,
         "bryan": 37,
         "claudio": 349,
         "clive": 298,
@@ -999,10 +999,10 @@
         "reina": 50,
         "victor": 58
       },
-      "matchLosses": 1605,
-      "matchWins": 2344,
+      "matchLosses": 1610,
+      "matchWins": 2351,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 3949,
+      "totalMatches": 3961,
       "winRate": 0.594
     },
     "nyx": {
@@ -1045,11 +1045,11 @@
         "lee": 76,
         "victor": 5
       },
-      "matchLosses": 148,
-      "matchWins": 457,
+      "matchLosses": 149,
+      "matchWins": 461,
       "mostPlayedCharacter": "dragunov",
-      "totalMatches": 605,
-      "winRate": 0.755
+      "totalMatches": 610,
+      "winRate": 0.756
     },
     "sugarfree": {
       "charUsage": {
