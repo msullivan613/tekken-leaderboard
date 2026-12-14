@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 27333,
+  "basedOnMatchCount": 27422,
   "charMatchups": {
     "afriking:armor_king|bigkuma:kuma": {
       "matchesA": 2,
@@ -14,7 +14,7 @@
       "matchesB": 0
     }
   },
-  "generatedAt": "2026-12-13T20:44:31.494Z",
+  "generatedAt": "2026-12-14T11:54:06.758Z",
   "headToHead": {
     "afriking|bigkuma": {
       "matchesA": 2,
@@ -27,6 +27,12 @@
       "matchesB": 20,
       "roundsA": 32,
       "roundsB": 69
+    },
+    "kingbreadsticks|kragsloor": {
+      "matchesA": 1,
+      "matchesB": 2,
+      "roundsA": 4,
+      "roundsB": 7
     },
     "kingbreadsticks|omni": {
       "matchesA": 2,
@@ -118,14 +124,14 @@
     "holycrow": {
       "charUsage": {
         "azucena": 67,
-        "jun": 89,
+        "jun": 102,
         "shaheen": 323
       },
-      "matchLosses": 180,
-      "matchWins": 299,
+      "matchLosses": 188,
+      "matchWins": 304,
       "mostPlayedCharacter": "shaheen",
-      "totalMatches": 479,
-      "winRate": 0.624
+      "totalMatches": 492,
+      "winRate": 0.618
     },
     "kingbreadsticks": {
       "charUsage": {
@@ -143,16 +149,16 @@
         "shaheen": 15,
         "victor": 12
       },
-      "matchLosses": 655,
-      "matchWins": 1169,
+      "matchLosses": 658,
+      "matchWins": 1175,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 1824,
+      "totalMatches": 1833,
       "winRate": 0.641
     },
     "kragsloor": {
       "charUsage": {
         "anna": 2,
-        "bob": 490,
+        "bob": 554,
         "bryan": 155,
         "dragunov": 153,
         "fahkumram": 267,
@@ -162,11 +168,11 @@
         "miary_zo": 2,
         "steve": 31
       },
-      "matchLosses": 390,
-      "matchWins": 786,
+      "matchLosses": 421,
+      "matchWins": 819,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 1176,
-      "winRate": 0.668
+      "totalMatches": 1240,
+      "winRate": 0.66
     },
     "literally_kirby": {
       "charUsage": {
@@ -232,17 +238,17 @@
     "phine": {
       "charUsage": {
         "asuka": 1,
-        "azucena": 7681,
+        "azucena": 7687,
         "bob": 5,
         "jun": 476,
         "kunimitsu": 462,
         "paul": 32
       },
-      "matchLosses": 2991,
-      "matchWins": 5666,
+      "matchLosses": 2992,
+      "matchWins": 5671,
       "mostPlayedCharacter": "azucena",
-      "totalMatches": 8657,
-      "winRate": 0.654
+      "totalMatches": 8663,
+      "winRate": 0.655
     },
     "puma": {
       "charUsage": {
