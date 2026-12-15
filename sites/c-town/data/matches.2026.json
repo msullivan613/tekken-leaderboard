@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:54:57.139Z",
+  "generatedAt": "2026-12-15T09:18:24.046Z",
   "matches": [
     {
       "a": {
@@ -270674,6 +270674,52 @@
         "rank": "tekken_god_supreme"
       },
       "b": {
+        "character": "bob",
+        "name": "Thingama",
+        "playerId": "nyx",
+        "polarisId": "32JbyqQN3MMJ",
+        "rank": "garyu"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:2Hy6QrbY5HDT-32JbyqQN3MMJ:1794673425",
+      "playedAt": "2026-11-14T16:23:45.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "jin",
+        "name": "Jinsenpai",
+        "playerId": null,
+        "polarisId": "2Hy6QrbY5HDT",
+        "rank": "tekken_god_supreme"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Thingama",
+        "playerId": "nyx",
+        "polarisId": "32JbyqQN3MMJ",
+        "rank": "garyu"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:2Hy6QrbY5HDT-32JbyqQN3MMJ:1794673583",
+      "playedAt": "2026-11-14T16:26:23.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "jin",
+        "name": "Jinsenpai",
+        "playerId": null,
+        "polarisId": "2Hy6QrbY5HDT",
+        "rank": "tekken_god_supreme"
+      },
+      "b": {
         "character": "panda",
         "name": "Beanba Rito",
         "playerId": "bigman",
@@ -270707,6 +270753,52 @@
       "crew": false,
       "id": "ewgf:2Hy6QrbY5HDT-4899Drd8678h:1794673993",
       "playedAt": "2026-11-14T16:33:13.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "Thingama",
+        "playerId": "nyx",
+        "polarisId": "32JbyqQN3MMJ",
+        "rank": "garyu"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "player",
+      "crew": true,
+      "id": "ewgf:32JbyqQN3MMJ-4899Drd8678h:1794674149",
+      "playedAt": "2026-11-14T16:35:49.000Z",
+      "roundsA": 0,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "Thingama",
+        "playerId": "nyx",
+        "polarisId": "32JbyqQN3MMJ",
+        "rank": "garyu"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "player",
+      "crew": true,
+      "id": "ewgf:32JbyqQN3MMJ-4899Drd8678h:1794674327",
+      "playedAt": "2026-11-14T16:38:47.000Z",
       "roundsA": 1,
       "roundsB": 3,
       "winner": "b"
@@ -305535,6 +305627,259 @@
     },
     {
       "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797136010",
+      "playedAt": "2026-12-13T04:26:50.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797136253",
+      "playedAt": "2026-12-13T04:30:53.000Z",
+      "roundsA": 0,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797136471",
+      "playedAt": "2026-12-13T04:34:31.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797136647",
+      "playedAt": "2026-12-13T04:37:27.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797136918",
+      "playedAt": "2026-12-13T04:41:58.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797137101",
+      "playedAt": "2026-12-13T04:45:01.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797137359",
+      "playedAt": "2026-12-13T04:49:19.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797137683",
+      "playedAt": "2026-12-13T04:54:43.000Z",
+      "roundsA": 2,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797137975",
+      "playedAt": "2026-12-13T04:59:35.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797138148",
+      "playedAt": "2026-12-13T05:02:28.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES39 C-Sticks",
+        "playerId": null,
+        "polarisId": "4eNRg85Qgrfy",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:4899Drd8678h-4eNRg85Qgrfy:1797138366",
+      "playedAt": "2026-12-13T05:06:06.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
         "character": "heihachi",
         "name": "ChamK Mishima",
         "playerId": "chamk",
@@ -306360,6 +306705,167 @@
       "roundsA": 3,
       "roundsB": 1,
       "winner": "a"
+    },
+    {
+      "a": {
+        "character": "jun",
+        "name": "holycrow",
+        "playerId": null,
+        "polarisId": "2YTmMj474bny",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "0e73565ce2b241d6930bc4e087581790",
+      "playedAt": "2026-12-13T19:44:31.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "jun",
+        "name": "holycrow",
+        "playerId": null,
+        "polarisId": "2YTmMj474bny",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "290c891ddc5e40c3b734fc3443802975",
+      "playedAt": "2026-12-13T19:48:31.000Z",
+      "roundsA": 2,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "jun",
+        "name": "holycrow",
+        "playerId": null,
+        "polarisId": "2YTmMj474bny",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "68661b78247c441b824f2f5883113c6b",
+      "playedAt": "2026-12-13T19:52:00.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "armor_king",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "clive",
+        "name": "Spirit",
+        "playerId": null,
+        "polarisId": "5t95btD2h9Qa",
+        "rank": "god_of_destruction_i"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "e968bfcd487d46f798c556de47fd8b3a",
+      "playedAt": "2026-12-13T19:55:08.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "devil_jin",
+        "name": "RQ3N",
+        "playerId": null,
+        "polarisId": "4Q85yHJf9FJB",
+        "rank": "god_of_destruction_vi"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "2c90a9afd91a4c0d964c689e37303186",
+      "playedAt": "2026-12-13T20:00:29.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "devil_jin",
+        "name": "RQ3N",
+        "playerId": null,
+        "polarisId": "4Q85yHJf9FJB",
+        "rank": "god_of_destruction_vi"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "43f1b90636fd4f718125808d406facf2",
+      "playedAt": "2026-12-13T20:03:32.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "hwoarang",
+        "name": "Fake rev",
+        "playerId": null,
+        "polarisId": "4nraG86jdTBy",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "402d307ce748487e973bb048278ed468",
+      "playedAt": "2026-12-13T20:07:09.000Z",
+      "roundsA": 2,
+      "roundsB": 3,
+      "winner": "b"
     }
   ],
   "schemaVersion": 2,
