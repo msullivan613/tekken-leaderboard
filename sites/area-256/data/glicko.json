@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:41:26.091Z",
+  "generatedAt": "2026-12-18T03:32:04.359Z",
   "pairs": [
     {
       "character": "leroy",
@@ -333,14 +333,14 @@
     },
     {
       "character": "clive",
-      "confidence": "provisional",
-      "games": 948,
-      "lastUpdated": "2026-04-18T02:11:39.000Z",
+      "confidence": "unqualified",
+      "games": 959,
+      "lastUpdated": "2026-12-18T02:35:54.000Z",
       "pairId": "3hBB-83gE-7EAG:clive",
       "playerId": "skrt",
-      "provisional": true,
-      "rating": 1614,
-      "sigmaSquared": 114
+      "provisional": false,
+      "rating": 1510,
+      "sigmaSquared": 84
     },
     {
       "character": "dragunov",
@@ -455,13 +455,13 @@
     {
       "character": "bob",
       "confidence": "leaderboard",
-      "games": 1565,
-      "lastUpdated": "2026-12-08T03:15:18.000Z",
+      "games": 1577,
+      "lastUpdated": "2026-12-17T22:47:58.000Z",
       "pairId": "3JAY-QR5R-dNJh:bob",
       "playerId": "nullified",
       "provisional": false,
-      "rating": 1968,
-      "sigmaSquared": 66
+      "rating": 1981,
+      "sigmaSquared": 65
     },
     {
       "character": "claudio",
