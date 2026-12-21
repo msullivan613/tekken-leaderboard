@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:58:27.995Z",
+  "generatedAt": "2026-12-21T23:58:55.161Z",
   "matches": [
     {
       "a": {
@@ -309209,6 +309209,98 @@
       "crew": false,
       "id": "1c9dbe5bf18f4c7f906f37b25e937e14",
       "playedAt": "2026-12-13T21:00:19.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "No idea U Doin",
+        "playerId": null,
+        "polarisId": "2R5F8NegnFME",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "f953d3c9acd748d592933774e40cf345",
+      "playedAt": "2026-12-14T00:39:55.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "No idea U Doin",
+        "playerId": null,
+        "polarisId": "2R5F8NegnFME",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "ed0b9557bb00474abba89ae010874d30",
+      "playedAt": "2026-12-14T00:43:23.000Z",
+      "roundsA": 2,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "nina",
+        "name": "Hinata3k_",
+        "playerId": null,
+        "polarisId": "4hLmgD684HM4",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "e8c3c0f7bb894d8abf5f1a4caee874cf",
+      "playedAt": "2026-12-14T00:45:29.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "kuma",
+        "name": "BES | BigMan",
+        "playerId": "bigman",
+        "polarisId": "4899Drd8678h",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "nina",
+        "name": "Hinata3k_",
+        "playerId": null,
+        "polarisId": "4hLmgD684HM4",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "affe8f1c6b884404a6d4c9937db9597c",
+      "playedAt": "2026-12-14T00:48:53.000Z",
       "roundsA": 3,
       "roundsB": 2,
       "winner": "a"
