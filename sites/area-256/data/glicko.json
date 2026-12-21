@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:58:58.706Z",
+  "generatedAt": "2026-12-21T03:31:01.941Z",
   "pairs": [
     {
       "character": "leroy",
@@ -334,13 +334,13 @@
     {
       "character": "clive",
       "confidence": "leaderboard",
-      "games": 980,
-      "lastUpdated": "2026-12-20T18:39:04.000Z",
+      "games": 986,
+      "lastUpdated": "2026-12-21T02:34:47.000Z",
       "pairId": "3hBB-83gE-7EAG:clive",
       "playerId": "skrt",
       "provisional": false,
-      "rating": 1585,
-      "sigmaSquared": 70
+      "rating": 1569,
+      "sigmaSquared": 67
     },
     {
       "character": "dragunov",
@@ -355,14 +355,14 @@
     },
     {
       "character": "eddy",
-      "confidence": "provisional",
-      "games": 309,
-      "lastUpdated": "2025-11-08T07:46:46.000Z",
+      "confidence": "unqualified",
+      "games": 316,
+      "lastUpdated": "2026-12-21T03:10:19.000Z",
       "pairId": "3hBB-83gE-7EAG:eddy",
       "playerId": "skrt",
-      "provisional": true,
-      "rating": 1743,
-      "sigmaSquared": 122
+      "provisional": false,
+      "rating": 1613,
+      "sigmaSquared": 98
     },
     {
       "character": "heihachi",
@@ -619,14 +619,14 @@
     },
     {
       "character": "feng",
-      "confidence": "unqualified",
-      "games": 298,
-      "lastUpdated": "2026-12-04T03:47:51.000Z",
+      "confidence": "leaderboard",
+      "games": 305,
+      "lastUpdated": "2026-12-21T03:14:56.000Z",
       "pairId": "44eg-BAHA-424E:feng",
       "playerId": "rev_grizz",
       "provisional": false,
-      "rating": 1748,
-      "sigmaSquared": 79
+      "rating": 1714,
+      "sigmaSquared": 74
     },
     {
       "character": "king",
@@ -1027,13 +1027,13 @@
     {
       "character": "leroy",
       "confidence": "leaderboard",
-      "games": 2026,
-      "lastUpdated": "2026-12-20T19:51:31.000Z",
+      "games": 2035,
+      "lastUpdated": "2026-12-20T23:28:51.000Z",
       "pairId": "5Dd9-FT34-6q44:leroy",
       "playerId": "kingbreadsticks",
       "provisional": false,
-      "rating": 2157,
-      "sigmaSquared": 63
+      "rating": 2134,
+      "sigmaSquared": 62
     },
     {
       "character": "lidia",
@@ -1070,14 +1070,14 @@
     },
     {
       "character": "armor_king",
-      "confidence": "unqualified",
-      "games": 1029,
-      "lastUpdated": "2026-07-09T23:40:50.000Z",
+      "confidence": "leaderboard",
+      "games": 1054,
+      "lastUpdated": "2026-12-21T03:30:03.000Z",
       "pairId": "5EeM-RAhn-HbJd:armor_king",
       "playerId": "afriking",
       "provisional": false,
-      "rating": 2182,
-      "sigmaSquared": 91
+      "rating": 2246,
+      "sigmaSquared": 69
     },
     {
       "character": "lars",
