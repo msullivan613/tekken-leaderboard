@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:57:45.809Z",
+  "generatedAt": "2026-12-23T22:28:59.176Z",
   "matches": [
     {
       "a": {
@@ -629398,6 +629398,75 @@
     },
     {
       "a": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "claudio",
+        "name": "CristhianMRZ",
+        "playerId": null,
+        "polarisId": "5aj3gYqnqmdB",
+        "rank": "god_of_destruction_ii"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "90155015d4074159bfd0c2f4f672374c",
+      "playedAt": "2026-12-14T12:46:46.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "yoshimitsu",
+        "name": "Throwartist",
+        "playerId": null,
+        "polarisId": "23NL32f88rHQ",
+        "rank": "god_of_destruction_iv"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "2f4246e2b1f34a89ba62eded2e828476",
+      "playedAt": "2026-12-14T12:51:15.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "yoshimitsu",
+        "name": "Throwartist",
+        "playerId": null,
+        "polarisId": "23NL32f88rHQ",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "ad04ca0c73304563b3135ab4151154c6",
+      "playedAt": "2026-12-14T12:53:30.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
+      "winner": "a"
+    },
+    {
+      "a": {
         "character": null,
         "name": "Kingbreadsticks",
         "playerId": "kingbreadsticks",
@@ -629418,6 +629487,29 @@
       "roundsA": 0,
       "roundsB": 3,
       "winner": "b"
+    },
+    {
+      "a": {
+        "character": "law",
+        "name": "Vladeasy",
+        "playerId": null,
+        "polarisId": "2bBYqQLhbje8",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "090e90e42a3447bd88821d6c89e2d372",
+      "playedAt": "2026-12-14T12:57:48.000Z",
+      "roundsA": 3,
+      "roundsB": 2,
+      "winner": "a"
     },
     {
       "a": {
@@ -629444,6 +629536,29 @@
     },
     {
       "a": {
+        "character": "lars",
+        "name": "10th Kyu",
+        "playerId": null,
+        "polarisId": "2YFHtE2iJbgr",
+        "rank": "god_of_destruction_iv"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "67645cb70d824d88b653351c4fe6f622",
+      "playedAt": "2026-12-14T13:01:44.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
         "character": "heihachi",
         "name": "KVP?",
         "playerId": null,
@@ -629467,6 +629582,29 @@
     },
     {
       "a": {
+        "character": "leroy",
+        "name": "Omni8",
+        "playerId": null,
+        "polarisId": "2FmANAHfqymM",
+        "rank": "god_of_destruction_ii"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "9071676006e9499298c53e1941988d12",
+      "playedAt": "2026-12-14T13:05:05.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
         "character": "miary_zo",
         "name": "Xcited_Tk",
         "playerId": null,
@@ -629485,6 +629623,75 @@
       "id": "ff78bb08e84b461f99a1e8fb3c23510b",
       "playedAt": "2026-12-14T13:08:00.000Z",
       "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "jin",
+        "name": "TekkenChampion",
+        "playerId": null,
+        "polarisId": "2FRqHgqbtyHn",
+        "rank": "god_of_destruction_iii"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "c941165ab7cc40cd8a16228d8ac6584f",
+      "playedAt": "2026-12-14T13:09:28.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "panda",
+        "name": "No I won!!!",
+        "playerId": null,
+        "polarisId": "5ba8Hjg3FN4T",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "45302540f1e845ba9ffc3a366fc14730",
+      "playedAt": "2026-12-14T13:12:14.000Z",
+      "roundsA": 0,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": null,
+        "name": "nobody",
+        "playerId": null,
+        "polarisId": "3tLEmn3dyJaa",
+        "rank": "god_of_destruction_vi"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "f0e528d8b5ec4416bc3a1f4bb1c9c663",
+      "playedAt": "2026-12-14T13:51:33.000Z",
+      "roundsA": 2,
       "roundsB": 3,
       "winner": "b"
     },
