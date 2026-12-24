@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 14016,
+  "basedOnMatchCount": 14075,
   "charMatchups": {
     "bigman:armor_king|burny:paul": {
       "matchesA": 0,
@@ -18,7 +18,7 @@
       "matchesB": 0
     },
     "bigman:armor_king|fop:reina": {
-      "matchesA": 15,
+      "matchesA": 16,
       "matchesB": 31
     },
     "bigman:armor_king|gnarlyidk:panda": {
@@ -87,7 +87,7 @@
     },
     "bigman:kuma|burny:victor": {
       "matchesA": 2,
-      "matchesB": 8
+      "matchesB": 9
     },
     "bigman:kuma|code:leo": {
       "matchesA": 3,
@@ -306,8 +306,8 @@
       "matchesB": 0
     },
     "burny:paul|fop:reina": {
-      "matchesA": 38,
-      "matchesB": 3
+      "matchesA": 43,
+      "matchesB": 5
     },
     "burny:paul|mickrus:heihachi": {
       "matchesA": 4,
@@ -355,7 +355,7 @@
     },
     "burny:victor|fop:reina": {
       "matchesA": 32,
-      "matchesB": 4
+      "matchesB": 5
     },
     "burny:victor|mickrus:lee": {
       "matchesA": 11,
@@ -634,13 +634,13 @@
       "matchesB": 0
     }
   },
-  "generatedAt": "2026-12-23T22:29:52.317Z",
+  "generatedAt": "2026-12-24T04:29:44.497Z",
   "headToHead": {
     "bigman|burny": {
       "matchesA": 6,
-      "matchesB": 19,
-      "roundsA": 29,
-      "roundsB": 63
+      "matchesB": 20,
+      "roundsA": 31,
+      "roundsB": 66
     },
     "bigman|chamk": {
       "matchesA": 0,
@@ -661,10 +661,10 @@
       "roundsB": 2
     },
     "bigman|fop": {
-      "matchesA": 88,
+      "matchesA": 89,
       "matchesB": 128,
-      "roundsA": 381,
-      "roundsB": 487
+      "roundsA": 384,
+      "roundsB": 489
     },
     "bigman|gnarlyidk": {
       "matchesA": 16,
@@ -721,10 +721,10 @@
       "roundsB": 3
     },
     "burny|fop": {
-      "matchesA": 73,
-      "matchesB": 10,
-      "roundsA": 229,
-      "roundsB": 91
+      "matchesA": 78,
+      "matchesB": 13,
+      "roundsA": 249,
+      "roundsB": 104
     },
     "burny|gnarlyidk": {
       "matchesA": 1,
@@ -880,22 +880,23 @@
   "players": {
     "bigman": {
       "charUsage": {
-        "armor_king": 839,
+        "armor_king": 840,
         "bob": 42,
         "heihachi": 88,
         "jin": 1,
+        "kazuya": 1,
         "king": 3,
-        "kuma": 2403,
+        "kuma": 2404,
         "kunimitsu": 13,
         "nina": 10,
-        "panda": 1068,
+        "panda": 1074,
         "paul": 7,
         "reina": 8
       },
-      "matchLosses": 2334,
-      "matchWins": 2148,
+      "matchLosses": 2341,
+      "matchWins": 2150,
       "mostPlayedCharacter": "kuma",
-      "totalMatches": 4482,
+      "totalMatches": 4491,
       "winRate": 0.479
     },
     "burny": {
@@ -905,15 +906,15 @@
         "clive": 2,
         "dragunov": 2,
         "hwoarang": 61,
-        "paul": 580,
+        "paul": 587,
         "shaheen": 1,
-        "victor": 426
+        "victor": 428
       },
-      "matchLosses": 213,
-      "matchWins": 875,
+      "matchLosses": 216,
+      "matchWins": 881,
       "mostPlayedCharacter": "paul",
-      "totalMatches": 1088,
-      "winRate": 0.804
+      "totalMatches": 1097,
+      "winRate": 0.803
     },
     "chamk": {
       "charUsage": {
@@ -978,18 +979,18 @@
         "leroy": 16,
         "lili": 8,
         "paul": 41,
-        "reina": 1920,
+        "reina": 1971,
         "shaheen": 5,
         "steve": 1,
         "xiaoyu": 1,
         "yoshimitsu": 1,
         "zafina": 1
       },
-      "matchLosses": 757,
-      "matchWins": 1402,
+      "matchLosses": 769,
+      "matchWins": 1441,
       "mostPlayedCharacter": "reina",
-      "totalMatches": 2159,
-      "winRate": 0.649
+      "totalMatches": 2210,
+      "winRate": 0.652
     },
     "gnarlyidk": {
       "charUsage": {
