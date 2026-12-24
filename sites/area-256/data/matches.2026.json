@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:28:44.753Z",
+  "generatedAt": "2026-12-24T13:02:15.168Z",
   "matches": [
     {
       "a": {
@@ -655039,6 +655039,52 @@
       "playedAt": "2026-12-23T01:26:50.000Z",
       "roundsA": 3,
       "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "leroy",
+        "name": "anmitsu",
+        "playerId": null,
+        "polarisId": "3fJLrLnEbm82",
+        "rank": "god_of_destruction_iii"
+      },
+      "b": {
+        "character": null,
+        "name": "SkRt",
+        "playerId": "skrt",
+        "polarisId": "3hBB83gE7EAG",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "0dbd5405cad04335a167df4c7dba8b45",
+      "playedAt": "2026-12-23T01:28:59.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": null,
+        "name": "SkRt",
+        "playerId": "skrt",
+        "polarisId": "3hBB83gE7EAG",
+        "rank": "god_of_destruction_iv"
+      },
+      "b": {
+        "character": "reina",
+        "name": "LazyKrill",
+        "playerId": null,
+        "polarisId": "4e3tGGt63gT4",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "eb9684c9c2314d57bf59ca7f0ca9aa38",
+      "playedAt": "2026-12-23T01:32:00.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
       "winner": "a"
     }
   ],

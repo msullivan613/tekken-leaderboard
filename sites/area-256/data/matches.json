@@ -1,7 +1,7 @@
 {
   "crewMatchCount": 8,
   "feedMatchCount": 403,
-  "generatedAt": "2026-12-24T04:28:44.753Z",
+  "generatedAt": "2026-12-24T13:02:15.168Z",
   "matches": [
     {
       "a": {
@@ -6606,52 +6606,6 @@
     },
     {
       "a": {
-        "character": "leroy",
-        "name": "anmitsu",
-        "playerId": null,
-        "polarisId": "3fJLrLnEbm82",
-        "rank": "god_of_destruction_iii"
-      },
-      "b": {
-        "character": null,
-        "name": "SkRt",
-        "playerId": "skrt",
-        "polarisId": "3hBB83gE7EAG",
-        "rank": "god_of_destruction_iv"
-      },
-      "battleType": "ranked",
-      "crew": false,
-      "id": "0dbd5405cad04335a167df4c7dba8b45",
-      "playedAt": "2026-12-23T01:28:59.000Z",
-      "roundsA": 1,
-      "roundsB": 3,
-      "winner": "b"
-    },
-    {
-      "a": {
-        "character": null,
-        "name": "SkRt",
-        "playerId": "skrt",
-        "polarisId": "3hBB83gE7EAG",
-        "rank": "god_of_destruction_iv"
-      },
-      "b": {
-        "character": "reina",
-        "name": "LazyKrill",
-        "playerId": null,
-        "polarisId": "4e3tGGt63gT4",
-        "rank": "god_of_destruction_iv"
-      },
-      "battleType": "ranked",
-      "crew": false,
-      "id": "eb9684c9c2314d57bf59ca7f0ca9aa38",
-      "playedAt": "2026-12-23T01:32:00.000Z",
-      "roundsA": 3,
-      "roundsB": 0,
-      "winner": "a"
-    },
-    {
-      "a": {
         "character": null,
         "name": "SkRt",
         "playerId": "skrt",
@@ -9453,6 +9407,52 @@
       "id": "201e8ac2986f41c8a8c4abd8fb023972",
       "playedAt": "2026-12-24T00:27:00.000Z",
       "roundsA": 2,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": null,
+        "name": "SkRt",
+        "playerId": "skrt",
+        "polarisId": "3hBB83gE7EAG",
+        "rank": "god_of_destruction_iv"
+      },
+      "b": {
+        "character": "kazuya",
+        "name": "DreadfulOtaku",
+        "playerId": null,
+        "polarisId": "3tDRFDjTDg6Q",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "1742568a26044bcaa8f89aa793b723e3",
+      "playedAt": "2026-12-24T06:49:05.000Z",
+      "roundsA": 3,
+      "roundsB": 0,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "leo",
+        "name": "constant sorrow",
+        "playerId": null,
+        "polarisId": "357MYTQntiin",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": null,
+        "name": "SkRt",
+        "playerId": "skrt",
+        "polarisId": "3hBB83gE7EAG",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "71282e94010547ce9a5a5ae1e901dd40",
+      "playedAt": "2026-12-24T07:27:30.000Z",
+      "roundsA": 1,
       "roundsB": 3,
       "winner": "b"
     }
