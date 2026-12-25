@@ -1,7 +1,7 @@
 {
   "crewMatchCount": 96,
   "feedMatchCount": 258,
-  "generatedAt": "2026-12-25T12:56:15.500Z",
+  "generatedAt": "2026-12-25T22:23:23.935Z",
   "matches": [
     {
       "a": {
@@ -6368,29 +6368,6 @@
       },
       "battleType": "player",
       "crew": false,
-      "id": "ewgf:3E4Rn7J9e32T-3iqqr8HaEjtn:1798078786",
-      "playedAt": "2026-12-24T02:19:46.000Z",
-      "roundsA": 3,
-      "roundsB": 0,
-      "winner": "a"
-    },
-    {
-      "a": {
-        "character": "reina",
-        "name": "FopFopFop",
-        "playerId": "fop",
-        "polarisId": "3E4Rn7J9e32T",
-        "rank": "god_of_destruction_i"
-      },
-      "b": {
-        "character": "leroy",
-        "name": "Nickken",
-        "playerId": null,
-        "polarisId": "3iqqr8HaEjtn",
-        "rank": "mighty_ruler"
-      },
-      "battleType": "player",
-      "crew": false,
       "id": "ewgf:3E4Rn7J9e32T-3iqqr8HaEjtn:1798078982",
       "playedAt": "2026-12-24T02:23:02.000Z",
       "roundsA": 3,
@@ -7707,6 +7684,29 @@
       "roundsA": 1,
       "roundsB": 3,
       "winner": "b"
+    },
+    {
+      "a": {
+        "character": "reina",
+        "name": "FopFopFop",
+        "playerId": "fop",
+        "polarisId": "3E4Rn7J9e32T",
+        "rank": "god_of_destruction_i"
+      },
+      "b": {
+        "character": "leroy",
+        "name": "Nickken",
+        "playerId": null,
+        "polarisId": "3iqqr8HaEjtn",
+        "rank": "flame_ruler"
+      },
+      "battleType": "player",
+      "crew": false,
+      "id": "ewgf:3E4Rn7J9e32T-3iqqr8HaEjtn:1798150900",
+      "playedAt": "2026-12-24T22:21:40.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
     },
     {
       "a": {
