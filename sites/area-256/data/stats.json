@@ -1,5 +1,5 @@
 {
-  "basedOnMatchCount": 29090,
+  "basedOnMatchCount": 29237,
   "charMatchups": {
     "afriking:armor_king|bigkuma:kuma": {
       "matchesA": 2,
@@ -9,12 +9,16 @@
       "matchesA": 6,
       "matchesB": 20
     },
+    "goul:asuka|kingbreadsticks:bob": {
+      "matchesA": 1,
+      "matchesB": 0
+    },
     "kingbreadsticks:bryan|omni:armor_king": {
       "matchesA": 2,
       "matchesB": 0
     }
   },
-  "generatedAt": "2026-12-26T04:05:26.819Z",
+  "generatedAt": "2026-12-26T12:15:03.561Z",
   "headToHead": {
     "afriking|bigkuma": {
       "matchesA": 2,
@@ -27,6 +31,12 @@
       "matchesB": 20,
       "roundsA": 32,
       "roundsB": 69
+    },
+    "goul|kingbreadsticks": {
+      "matchesA": 1,
+      "matchesB": 0,
+      "roundsA": 3,
+      "roundsB": 0
     },
     "holycrow|kingbreadsticks": {
       "matchesA": 0,
@@ -116,38 +126,38 @@
     },
     "goul": {
       "charUsage": {
-        "asuka": 46,
-        "dragunov": 275,
-        "kunimitsu": 180,
+        "asuka": 71,
+        "dragunov": 282,
+        "kunimitsu": 198,
         "xiaoyu": 570
       },
-      "matchLosses": 258,
-      "matchWins": 813,
+      "matchLosses": 268,
+      "matchWins": 853,
       "mostPlayedCharacter": "xiaoyu",
-      "totalMatches": 1071,
-      "winRate": 0.759
+      "totalMatches": 1121,
+      "winRate": 0.761
     },
     "holycrow": {
       "charUsage": {
         "azucena": 67,
-        "jun": 437,
+        "jun": 453,
         "shaheen": 323
       },
-      "matchLosses": 346,
-      "matchWins": 481,
+      "matchLosses": 351,
+      "matchWins": 492,
       "mostPlayedCharacter": "jun",
-      "totalMatches": 827,
-      "winRate": 0.582
+      "totalMatches": 843,
+      "winRate": 0.584
     },
     "kingbreadsticks": {
       "charUsage": {
-        "armor_king": 297,
+        "armor_king": 300,
         "azucena": 89,
-        "bob": 432,
+        "bob": 502,
         "bryan": 87,
         "dragunov": 301,
         "feng": 118,
-        "king": 212,
+        "king": 221,
         "kunimitsu": 22,
         "lars": 121,
         "leroy": 238,
@@ -155,11 +165,11 @@
         "shaheen": 15,
         "victor": 12
       },
-      "matchLosses": 798,
-      "matchWins": 1328,
+      "matchLosses": 841,
+      "matchWins": 1367,
       "mostPlayedCharacter": "bob",
-      "totalMatches": 2126,
-      "winRate": 0.625
+      "totalMatches": 2208,
+      "winRate": 0.619
     },
     "kragsloor": {
       "charUsage": {
