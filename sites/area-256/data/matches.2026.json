@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:12:23.874Z",
+  "generatedAt": "2026-12-28T15:19:09.092Z",
   "matches": [
     {
       "a": {
@@ -665919,6 +665919,98 @@
       "roundsA": 3,
       "roundsB": 2,
       "winner": "a"
+    },
+    {
+      "a": {
+        "character": "kunimitsu",
+        "name": "Goul",
+        "playerId": "goul",
+        "polarisId": "54AbyiYHAb4B",
+        "rank": "god_of_destruction_iv"
+      },
+      "b": {
+        "character": "lili",
+        "name": "Quiet",
+        "playerId": null,
+        "polarisId": "5de49MfLTLn4",
+        "rank": "god_of_destruction_vi"
+      },
+      "battleType": "quick",
+      "crew": false,
+      "id": "e44bd50011a44a6d914776399ad16cc7",
+      "playedAt": "2026-12-26T12:15:24.000Z",
+      "roundsA": 2,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "king",
+        "name": "J-J-J-Jeed Unit",
+        "playerId": null,
+        "polarisId": "38q2ByaqJnmB",
+        "rank": "god_of_destruction"
+      },
+      "b": {
+        "character": "kunimitsu",
+        "name": "Goul",
+        "playerId": "goul",
+        "polarisId": "54AbyiYHAb4B",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "quick",
+      "crew": false,
+      "id": "aea862b3f6a9448d84f8bcb1ec8e996e",
+      "playedAt": "2026-12-26T12:19:54.000Z",
+      "roundsA": 0,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "steve",
+        "name": "MrGameJunkieTTV",
+        "playerId": null,
+        "polarisId": "35GnGg877Jgn",
+        "rank": "god_of_destruction"
+      },
+      "b": {
+        "character": "kunimitsu",
+        "name": "Goul",
+        "playerId": "goul",
+        "polarisId": "54AbyiYHAb4B",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "quick",
+      "crew": false,
+      "id": "325b329a247943aa86a95dff5775789f",
+      "playedAt": "2026-12-26T12:22:54.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": "steve",
+        "name": "MrGameJunkieTTV",
+        "playerId": null,
+        "polarisId": "35GnGg877Jgn",
+        "rank": "god_of_destruction"
+      },
+      "b": {
+        "character": "kunimitsu",
+        "name": "Goul",
+        "playerId": "goul",
+        "polarisId": "54AbyiYHAb4B",
+        "rank": "god_of_destruction_iv"
+      },
+      "battleType": "quick",
+      "crew": false,
+      "id": "5b245d14386847a49da71789628a961e",
+      "playedAt": "2026-12-26T12:25:02.000Z",
+      "roundsA": 0,
+      "roundsB": 3,
+      "winner": "b"
     }
   ],
   "schemaVersion": 2,
