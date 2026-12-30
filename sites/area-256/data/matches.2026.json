@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:30:24.088Z",
+  "generatedAt": "2026-12-30T13:30:10.937Z",
   "matches": [
     {
       "a": {
@@ -595376,6 +595376,29 @@
       "id": "86139714a1384c5ea632f43a5df8585a",
       "playedAt": "2026-11-30T08:54:34.000Z",
       "roundsA": 0,
+      "roundsB": 3,
+      "winner": "b"
+    },
+    {
+      "a": {
+        "character": null,
+        "name": "Kragsloor",
+        "playerId": "kragsloor",
+        "polarisId": "3H47D6QbFDBr",
+        "rank": "god_of_destruction_i"
+      },
+      "b": {
+        "character": "azucena",
+        "name": "Phine",
+        "playerId": "phine",
+        "polarisId": "5HyEnHGerLJ8",
+        "rank": "god_of_destruction_vii"
+      },
+      "battleType": "quick",
+      "crew": true,
+      "id": "e6e2942e9d3f4c61806f15ff83e51af2",
+      "playedAt": "2026-11-30T08:58:01.000Z",
+      "roundsA": 1,
       "roundsB": 3,
       "winner": "b"
     },
