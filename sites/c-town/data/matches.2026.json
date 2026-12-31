@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:46:20.682Z",
+  "generatedAt": "2026-12-31T23:02:15.672Z",
   "matches": [
     {
       "a": {
@@ -314893,6 +314893,52 @@
       "roundsA": 3,
       "roundsB": 1,
       "winner": "a"
+    },
+    {
+      "a": {
+        "character": "bob",
+        "name": "Nullified",
+        "playerId": "nullified",
+        "polarisId": "3JAYQR5RdNJh",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "kazuya",
+        "name": "Nine-0-Three",
+        "playerId": null,
+        "polarisId": "5fgige93DbET",
+        "rank": "god_of_destruction_iii"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "3037d5c603da4e3abda0525f63520834",
+      "playedAt": "2026-12-22T22:16:30.000Z",
+      "roundsA": 3,
+      "roundsB": 1,
+      "winner": "a"
+    },
+    {
+      "a": {
+        "character": "heihachi",
+        "name": "dznky",
+        "playerId": null,
+        "polarisId": "25NAtADHqeBj",
+        "rank": "god_of_destruction_v"
+      },
+      "b": {
+        "character": "bob",
+        "name": "Nullified",
+        "playerId": "nullified",
+        "polarisId": "3JAYQR5RdNJh",
+        "rank": "god_of_destruction_v"
+      },
+      "battleType": "ranked",
+      "crew": false,
+      "id": "f3f350f743a9410b99daf804286431b8",
+      "playedAt": "2026-12-22T22:19:42.000Z",
+      "roundsA": 1,
+      "roundsB": 3,
+      "winner": "b"
     },
     {
       "a": {
